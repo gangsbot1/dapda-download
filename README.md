@@ -6,11 +6,15 @@
 
 **[최신 버전 받기 (dapda.apk)](https://github.com/gangsbot1/dapda-download/releases/latest/download/dapda.apk)**
 
+PC로 이 페이지를 보고 있다면 안드로이드 휴대폰 카메라로 아래 QR을 찍으세요. 위 링크와 같은 파일이 바로 받아집니다.
+
+<img src="qr.png" width="220" alt="dapda.apk 받기 QR 코드">
+
 새 버전이 나와도 위 링크는 그대로입니다. 버전별 기록과 파일 확인값은 [Releases](https://github.com/gangsbot1/dapda-download/releases)에 있습니다.
 
 ## 설치
 
-1. 위 링크를 휴대폰 브라우저(크롬 등)에서 엽니다.
+1. 위 링크를 휴대폰 브라우저(크롬 등)에서 열거나, 휴대폰 카메라로 QR을 찍습니다.
 2. 다운로드가 끝나면 파일을 눌러 설치합니다.
 3. '출처를 알 수 없는 앱 설치'를 허용할지 물으면 허용합니다. 설치가 끝나면 다시 꺼 두셔도 됩니다.
 4. Play 프로텍트가 '인식할 수 없는 앱'이라고 안내하면 '세부정보' → '무시하고 설치'를 누릅니다. 플레이스토어를 거치지 않은 앱이면 모두 뜨는 안내입니다.
