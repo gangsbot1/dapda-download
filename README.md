@@ -2,6 +2,12 @@
 
 소상공인 리뷰·콘텐츠 서비스 **답다**의 안드로이드 테스트 앱입니다. 플레이스토어 출시 전이라 여기서 받아 설치합니다.
 
+## 아이폰에서 시연하기
+
+**아이폰 이용자는 [https://dapda-demo.vercel.app](https://dapda-demo.vercel.app) 에서 시연하세요.**
+
+앱을 설치하지 않고 사파리에서 바로 열리는 시연판입니다. 예시 매장으로 로그인된 화면이라 오늘·콘텐츠·리뷰·내 가게 탭을 모두 눌러 볼 수 있어요. 모든 내용은 예시이고, 누른 내용은 저장되지 않습니다.
+
 ## 받기
 
 **[최신 버전 받기 (dapda.apk)](https://github.com/gangsbot1/dapda-download/releases/latest/download/dapda.apk)**
